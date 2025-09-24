@@ -23,7 +23,7 @@ QString Calculator::calculate(const QString &op, double value)
     else if (op == "-") result -= value;
     else if (op == "*") result *= value;
     else if (op == "/") {
-        if (value == 0.0) error = "Ошибка ДЕЛЕНИЕ на 0 запрещено";
+        if (value == 0.0) error = "Ошибка деление на 0!!!";
         else result /= value;
     }
     else if (op == "x!") {
